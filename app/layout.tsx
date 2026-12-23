@@ -29,6 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
       images: [seo.ogImageUrl || "/og"],
     },
     twitter: { card: "summary_large_image" },
+    verification: { google: "I07Xx58JoO0Kweg8mmLOPOya5p_z5gPL_FJLSl37cig" },
   };
 }
 
